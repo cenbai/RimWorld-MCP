@@ -10,3 +10,6 @@ mcp-server/node_modules/
 # OS
 Thumbs.db
 .DS_Store
+
+# Harmony DLL
+0Harmony.dll
