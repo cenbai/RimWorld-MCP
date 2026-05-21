@@ -1,0 +1,13 @@
+{
+  "name": "rimworld-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server bridging ClaudeCode to RimWorld pawn control",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
